@@ -13,7 +13,7 @@ function App() {
   return (
     <BrowserRouter>
       <Routes>
-      <Route path="/new" element={<New />} />
+      <Route path="/" element={<New />} />
         <Route path="/women" element={<Women />} />
         <Route path="/product" element={<ProductPage />} />
         <Route path="/shopping-cart" element={<ShoppingCart />} />

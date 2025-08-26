@@ -24,7 +24,7 @@ function MainHeader() {
           <Container>
             <Navbar.Brand href="#" className="logo">Clothing</Navbar.Brand>
             <Nav className="mx-auto">
-              <Nav.Link href="/new">NEW IN</Nav.Link>
+              <Nav.Link href="/">NEW IN</Nav.Link>
               <Nav.Link href="/women">WOMEN</Nav.Link>
               <Nav.Link href="/luxury">LUXURY</Nav.Link>
               <Nav.Link href="/men">MEN</Nav.Link>

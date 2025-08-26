@@ -70,7 +70,7 @@ function ShoppingCart() {
            <div className="sub-total">
            <h3>Subtotal: Rs. 20,980.00</h3>
            <p>All charges are billed in PKR. While the content of your cart is currently displayed in , the checkout will use PKR at the most current exchange rate.</p>
-         <a href="">
+         <a href="/checkout">
          <Button className="checkout-btn">Check Out</Button>
          </a>
            </div>
